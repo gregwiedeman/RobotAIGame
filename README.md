@@ -116,7 +116,13 @@ cd frontend && npm test      # XSS prevention tests
 cd infrastructure && npm test # CDK assertions
 ```
 
-**Security features**: HTTPS enforced, private S3 with OAI, CORS configured, XSS prevention, input validation, no data collection
+**Security features**: 
+- HTTPS enforced via CloudFront
+- Private S3 bucket with Origin Access Identity (OAI) - no public access
+- CORS configured on API Gateway
+- XSS prevention in frontend
+- Input validation on all requests
+- No user data collection or storage
 
 ## Cost Estimate
 
