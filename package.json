@@ -1,0 +1,14 @@
+{
+  "name": "robot-race-game",
+  "version": "1.0.0",
+  "description": "AI Robot Racing Game",
+  "scripts": {
+    "build": "cd frontend && npm run build",
+    "deploy": "cd infrastructure && cdk deploy"
+  },
+  "devDependencies": {
+    "aws-cdk": "^2.120.0",
+    "aws-cdk-lib": "^2.120.0",
+    "constructs": "^10.0.0"
+  }
+}

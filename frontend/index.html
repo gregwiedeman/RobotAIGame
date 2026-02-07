@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Robot Race</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1>🤖 AI Robot Race 🏁</h1>
+        
+        <div id="selection-screen" class="screen active">
+            <h2>Pick Your Champion!</h2>
+            <div id="robot-selection">
+                <button class="robot-btn" data-robot="chatgpt">
+                    <span class="robot-icon">🤖</span>
+                    <span>ChatGPT</span>
+                </button>
+                <button class="robot-btn" data-robot="claude">
+                    <span class="robot-icon">🤖</span>
+                    <span>Claude</span>
+                </button>
+                <button class="robot-btn" data-robot="gemini">
+                    <span class="robot-icon">🤖</span>
+                    <span>Gemini</span>
+                </button>
+                <button class="robot-btn" data-robot="copilot">
+                    <span class="robot-icon">🤖</span>
+                    <span>Copilot</span>
+                </button>
+                <button class="robot-btn" data-robot="grok">
+                    <span class="robot-icon">🤖</span>
+                    <span>Grok</span>
+                </button>
+            </div>
+        </div>
+
+        <div id="race-screen" class="screen">
+            <div id="race-track">
+                <div class="lane" data-robot="chatgpt">
+                    <div class="robot">🤖</div>
+                    <span class="robot-label">ChatGPT</span>
+                </div>
+                <div class="lane" data-robot="claude">
+                    <div class="robot">🤖</div>
+                    <span class="robot-label">Claude</span>
+                </div>
+                <div class="lane" data-robot="gemini">
+                    <div class="robot">🤖</div>
+                    <span class="robot-label">Gemini</span>
+                </div>
+                <div class="lane" data-robot="copilot">
+                    <div class="robot">🤖</div>
+                    <span class="robot-label">Copilot</span>
+                </div>
+                <div class="lane" data-robot="grok">
+                    <div class="robot">🤖</div>
+                    <span class="robot-label">Grok</span>
+                </div>
+            </div>
+            <div class="finish-line">🏁</div>
+        </div>
+
+        <div id="winner-screen" class="screen result-screen">
+            <h2>🎉 WINNER WINNER CHICKEN DINNER! 🎉</h2>
+            <p id="winner-message"></p>
+            <button id="play-again-win" class="play-again-btn">Play Again</button>
+        </div>
+
+        <div id="loser-screen" class="screen result-screen">
+            <h2>😅 If You Ain't First, You're Last!</h2>
+            <p id="loser-message">Sorry, better luck next time!</p>
+            <button id="play-again-lose" class="play-again-btn">Play Again</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
